@@ -1,0 +1,6 @@
+{
+  "name": "KBC Urdu",
+  "description": "Kaun Banega Crorepati Urdu game with realistic lifelines, high-stakes timer, dynamic Gemini API backend questions, and robust guest player profile persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
